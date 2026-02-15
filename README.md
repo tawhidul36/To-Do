@@ -24,7 +24,7 @@ A simple RESTful Task API built with Go and the Gin web framework. This API prov
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/tawhidul36/To-Do.git
    cd go-practice
    ```
 
